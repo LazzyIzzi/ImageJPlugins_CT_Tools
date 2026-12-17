@@ -11,7 +11,8 @@ import java.io.File;
 import java.util.ArrayList;
 import java.util.Arrays;
 
-import CT_Tools_New.DialogParams.BeamHardenParams;
+import jhd.CT_Tools.DialogParams.BeamHardenParams;
+
 
 /*
  * This plugin simulates a Fan beam CT scan from 0 to 360 degrees
